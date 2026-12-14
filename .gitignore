@@ -1,0 +1,12 @@
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+.kotlin/
+dist/
+graphify-out/
+*.keystore
+*.jks
+.claude/settings.local.json
+build_artifacts/
